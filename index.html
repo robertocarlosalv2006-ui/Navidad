@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Navidad llegó</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="encabezado">
+        <h1>NAVIDAD ESTÁ AQUÍ</h1>
+    </div>
+
+    <div class="carta_navidad" id="cartanavidad">
+        ¡Carta de papá Noel!
+    </div>
+
+    <p class="mensaje">
+        Querido Santa, le pido que tenga una buena Navidad y gracias por cualquier cosa que me dé 😊😊
+    </p>
+
+    <img src="img/papanoel.png" alt="Papá Noel" class="img_cara_papanoel">
+    <img src="img/reno.png" alt="Reno" class="imag_reno">
+
+    <script src="js/script.js"></script>
+
+    <script>
+        for (let i = 0; i < 50; i++) {
+            let copo = document.createElement("div");
+            copo.classList.add("copo");
+            document.body.appendChild(copo);
+        }
+    </script>
+
+</body>
+</html>
